@@ -63,4 +63,4 @@ py cliente.py
 
 ## Licencia
 
-Este proyecto es academico y se comparte solo con fines educativos
+Este proyecto es académico
